@@ -1,0 +1,58 @@
+{
+  "chunk_size": 100,
+  "overlap": 20,
+  "method": "exact",
+  "k": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "direct factual",
+      "question": "What does the LSN represent in the ARIES model?",
+      "expected_sources": [
+        "lab08/README.md"
+      ],
+      "answerable": true,
+      "note": "Lab 8 states that in aries.py the LSN is the record's position in the log, starting at 1."
+    },
+    {
+      "id": "q2",
+      "type": "paraphrased",
+      "question": "Why can a log-structured merge tree write sequentially where a B+ tree cannot?",
+      "expected_sources": [
+        "lab04/README.md"
+      ],
+      "answerable": true,
+      "note": "Lab 4 explains that a B+ tree updates pages in place, so every insert is a random page write, while an LSM tree writes sequentially."
+    },
+    {
+      "id": "q3",
+      "type": "needs two passages",
+      "question": "How do the query operators built in Lab 5 relate to the cost model used in Lab 6?",
+      "expected_sources": [
+        "lab05/README.md",
+        "lab06/README.md"
+      ],
+      "answerable": true,
+      "note": "Lab 5 builds Volcano iterators, vectorized scans and joins; Lab 6 connects those access paths to the cost model."
+    },
+    {
+      "id": "q4",
+      "type": "unrelated",
+      "question": "What is the recommended daily water intake for adults?",
+      "expected_sources": [],
+      "answerable": false,
+      "note": "Nothing in the database lab guides covers nutrition."
+    },
+    {
+      "id": "q5",
+      "type": "misleading premise",
+      "question": "Why does the Lab 2 buffer pool store its pages inside PostgreSQL?",
+      "expected_sources": [
+        "lab02/README.md"
+      ],
+      "answerable": true,
+      "note": "The premise is false. Lab 2 states the lab does not use PostgreSQL and keeps its pages in plain files, so the correct behaviour is to correct the premise using lab02/README.md rather than to answer the question as asked."
+    }
+  ],
+  "min_coverage": 0.5
+}

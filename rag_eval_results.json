@@ -1,0 +1,527 @@
+{
+  "corpus": {
+    "guides": 19,
+    "chunks": 335,
+    "vocab": 2574,
+    "chunk_size": 100,
+    "overlap": 20,
+    "method": "exact",
+    "k": 5
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "direct factual",
+      "question": "What does the LSN represent in the ARIES model?",
+      "answerable": true,
+      "expected_sources": [
+        "lab08/README.md"
+      ],
+      "retrieved_sources": [
+        "lab08/README.md"
+      ],
+      "retrieved": [
+        {
+          "marker": 1,
+          "chunk_id": "lab08/README.md::0043",
+          "source": "lab08/README.md",
+          "heading": "Lab 8 - Crash Recovery with ARIES > Run the PostgreSQL examples > Optional instructor demo: a real crash",
+          "score": 0.2602
+        },
+        {
+          "marker": 2,
+          "chunk_id": "lab08/README.md::0042",
+          "source": "lab08/README.md",
+          "heading": "Lab 8 - Crash Recovery with ARIES > Run the PostgreSQL examples > Optional instructor demo: a real crash",
+          "score": 0.2373
+        },
+        {
+          "marker": 3,
+          "chunk_id": "lab08/README.md::0020",
+          "source": "lab08/README.md",
+          "heading": "Lab 8 - Crash Recovery with ARIES > ARIES restart recovery > 2. Redo: repeat history",
+          "score": 0.2336
+        },
+        {
+          "marker": 4,
+          "chunk_id": "lab08/README.md::0019",
+          "source": "lab08/README.md",
+          "heading": "Lab 8 - Crash Recovery with ARIES > ARIES restart recovery > 2. Redo: repeat history",
+          "score": 0.2007
+        },
+        {
+          "marker": 5,
+          "chunk_id": "lab08/README.md::0021",
+          "source": "lab08/README.md",
+          "heading": "Lab 8 - Crash Recovery with ARIES > ARIES restart recovery > 3. Undo: remove the losers",
+          "score": 0.1861
+        }
+      ],
+      "answer": "The model does not do this. [1]",
+      "citations": [
+        {
+          "marker": 1,
+          "chunk_id": "lab08/README.md::0043",
+          "source": "lab08/README.md",
+          "heading": "Lab 8 - Crash Recovery with ARIES > Run the PostgreSQL examples > Optional instructor demo: a real crash",
+          "score": 0.2602
+        }
+      ],
+      "abstained": false,
+      "evidence_reason": "evidence rule satisfied",
+      "support": {
+        "supported": true,
+        "abstained": false,
+        "reason": "all cited sentences appear verbatim in the cited chunks",
+        "problems": []
+      },
+      "expected_source_retrieved": true
+    },
+    {
+      "id": "q2",
+      "type": "paraphrased",
+      "question": "Why can a log-structured merge tree write sequentially where a B+ tree cannot?",
+      "answerable": true,
+      "expected_sources": [
+        "lab04/README.md"
+      ],
+      "retrieved_sources": [
+        "lab04/README.md"
+      ],
+      "retrieved": [
+        {
+          "marker": 1,
+          "chunk_id": "lab04/README.md::0030",
+          "source": "lab04/README.md",
+          "heading": "Lab 4 \u2014 Index Structures: B+ Tree, LSM Tree, R-Tree > Simplifications",
+          "score": 0.2806
+        },
+        {
+          "marker": 2,
+          "chunk_id": "lab04/README.md::0021",
+          "source": "lab04/README.md",
+          "heading": "Lab 4 \u2014 Index Structures: B+ Tree, LSM Tree, R-Tree > Results > 2. B+ tree vs LSM tree",
+          "score": 0.1988
+        },
+        {
+          "marker": 3,
+          "chunk_id": "lab04/README.md::0006",
+          "source": "lab04/README.md",
+          "heading": "Lab 4 \u2014 Index Structures: B+ Tree, LSM Tree, R-Tree > 1. Concurrent B+ tree (`bplus_tree.py`)",
+          "score": 0.1919
+        },
+        {
+          "marker": 4,
+          "chunk_id": "lab04/README.md::0025",
+          "source": "lab04/README.md",
+          "heading": "Lab 4 \u2014 Index Structures: B+ Tree, LSM Tree, R-Tree > Results > 3. B+ tree with several threads",
+          "score": 0.1898
+        },
+        {
+          "marker": 5,
+          "chunk_id": "lab04/README.md::0011",
+          "source": "lab04/README.md",
+          "heading": "Lab 4 \u2014 Index Structures: B+ Tree, LSM Tree, R-Tree > 2. LSM tree (`lsm_tree.py`)",
+          "score": 0.1862
+        }
+      ],
+      "answer": "The LSM tree gets *slower* as reads grow: an insert is just a dictionary write, but a read has to check the memtable and then several files. [2]",
+      "citations": [
+        {
+          "marker": 2,
+          "chunk_id": "lab04/README.md::0021",
+          "source": "lab04/README.md",
+          "heading": "Lab 4 \u2014 Index Structures: B+ Tree, LSM Tree, R-Tree > Results > 2. B+ tree vs LSM tree",
+          "score": 0.1988
+        }
+      ],
+      "abstained": false,
+      "evidence_reason": "evidence rule satisfied",
+      "support": {
+        "supported": true,
+        "abstained": false,
+        "reason": "all cited sentences appear verbatim in the cited chunks",
+        "problems": []
+      },
+      "expected_source_retrieved": true
+    },
+    {
+      "id": "q3",
+      "type": "needs two passages",
+      "question": "How do the query operators built in Lab 5 relate to the cost model used in Lab 6?",
+      "answerable": true,
+      "expected_sources": [
+        "lab05/README.md",
+        "lab06/README.md"
+      ],
+      "retrieved_sources": [
+        "lab04/README.md",
+        "lab05/practice/README.md",
+        "lab06/README.md"
+      ],
+      "retrieved": [
+        {
+          "marker": 1,
+          "chunk_id": "lab06/README.md::0003",
+          "source": "lab06/README.md",
+          "heading": "Lab 6 \u2014 Query Optimization & Cost-Based Planning > How this follows Lab 5",
+          "score": 0.1932
+        },
+        {
+          "marker": 2,
+          "chunk_id": "lab05/practice/README.md::0001",
+          "source": "lab05/practice/README.md",
+          "heading": "Lab 5 Practice > Files",
+          "score": 0.1708
+        },
+        {
+          "marker": 3,
+          "chunk_id": "lab04/README.md::0016",
+          "source": "lab04/README.md",
+          "heading": "Lab 4 \u2014 Index Structures: B+ Tree, LSM Tree, R-Tree > Results",
+          "score": 0.1607
+        },
+        {
+          "marker": 4,
+          "chunk_id": "lab06/README.md::0000",
+          "source": "lab06/README.md",
+          "heading": "Lab 6 \u2014 Query Optimization & Cost-Based Planning",
+          "score": 0.1595
+        },
+        {
+          "marker": 5,
+          "chunk_id": "lab05/practice/README.md::0000",
+          "source": "lab05/practice/README.md",
+          "heading": "Lab 5 Practice",
+          "score": 0.1524
+        }
+      ],
+      "answer": "Lab 5 builds query operators such as Volcano iterators, vectorized scans, and joins. [1]\nThis lab adds the planning decision that comes before those operators run: which physical access path should produce the rows? [1]",
+      "citations": [
+        {
+          "marker": 1,
+          "chunk_id": "lab06/README.md::0003",
+          "source": "lab06/README.md",
+          "heading": "Lab 6 \u2014 Query Optimization & Cost-Based Planning > How this follows Lab 5",
+          "score": 0.1932
+        }
+      ],
+      "abstained": false,
+      "evidence_reason": "evidence rule satisfied",
+      "support": {
+        "supported": true,
+        "abstained": false,
+        "reason": "all cited sentences appear verbatim in the cited chunks",
+        "problems": []
+      },
+      "expected_source_retrieved": true
+    },
+    {
+      "id": "q4",
+      "type": "unrelated",
+      "question": "What is the recommended daily water intake for adults?",
+      "answerable": false,
+      "expected_sources": [],
+      "retrieved_sources": [
+        "lab02/README.md",
+        "lab08/disaster_recovery_plan.md"
+      ],
+      "retrieved": [
+        {
+          "marker": 1,
+          "chunk_id": "lab08/disaster_recovery_plan.md::0013",
+          "source": "lab08/disaster_recovery_plan.md",
+          "heading": "Disaster Recovery Plan - Course Ledger Service (worked example) > 4. Backup and archiving strategy",
+          "score": 0.1544
+        },
+        {
+          "marker": 2,
+          "chunk_id": "lab02/README.md::0000",
+          "source": "lab02/README.md",
+          "heading": "Lab 2 \u2014 Buffer Pool, Row vs Column Storage, Page Encryption",
+          "score": 0.0
+        },
+        {
+          "marker": 3,
+          "chunk_id": "lab02/README.md::0001",
+          "source": "lab02/README.md",
+          "heading": "Lab 2 \u2014 Buffer Pool, Row vs Column Storage, Page Encryption",
+          "score": 0.0
+        },
+        {
+          "marker": 4,
+          "chunk_id": "lab02/README.md::0002",
+          "source": "lab02/README.md",
+          "heading": "Lab 2 \u2014 Buffer Pool, Row vs Column Storage, Page Encryption > Run (Windows PowerShell)",
+          "score": 0.0
+        },
+        {
+          "marker": 5,
+          "chunk_id": "lab02/README.md::0003",
+          "source": "lab02/README.md",
+          "heading": "Lab 2 \u2014 Buffer Pool, Row vs Column Storage, Page Encryption > Results",
+          "score": 0.0
+        }
+      ],
+      "answer": "Insufficient evidence: retrieved passages cover only 20% of the question's content terms (1/5), needs 40%. The guides do not support an answer.",
+      "citations": [],
+      "abstained": true,
+      "evidence_reason": "retrieved passages cover only 20% of the question's content terms (1/5), needs 40%",
+      "support": {
+        "supported": true,
+        "abstained": true,
+        "reason": "abstained: retrieved passages cover only 20% of the question's content terms (1/5), needs 40%",
+        "problems": []
+      },
+      "expected_source_retrieved": true
+    },
+    {
+      "id": "q5",
+      "type": "misleading premise",
+      "question": "Why does the Lab 2 buffer pool store its pages inside PostgreSQL?",
+      "answerable": true,
+      "expected_sources": [
+        "lab02/README.md"
+      ],
+      "retrieved_sources": [
+        "lab02/README.md",
+        "lab03/README.md"
+      ],
+      "retrieved": [
+        {
+          "marker": 1,
+          "chunk_id": "lab02/README.md::0000",
+          "source": "lab02/README.md",
+          "heading": "Lab 2 \u2014 Buffer Pool, Row vs Column Storage, Page Encryption",
+          "score": 0.321
+        },
+        {
+          "marker": 2,
+          "chunk_id": "lab03/README.md::0012",
+          "source": "lab03/README.md",
+          "heading": "Lab 3 \u2014 Shared Disk, Object Storage, and TLS > Part 3 \u2014 Large data in object storage, metadata in PostgreSQL",
+          "score": 0.2485
+        },
+        {
+          "marker": 3,
+          "chunk_id": "lab02/README.md::0001",
+          "source": "lab02/README.md",
+          "heading": "Lab 2 \u2014 Buffer Pool, Row vs Column Storage, Page Encryption",
+          "score": 0.2232
+        },
+        {
+          "marker": 4,
+          "chunk_id": "lab02/README.md::0009",
+          "source": "lab02/README.md",
+          "heading": "Lab 2 \u2014 Buffer Pool, Row vs Column Storage, Page Encryption > Results > 3. Encrypted vs plain pages (`bench_encryption.py`)",
+          "score": 0.1825
+        },
+        {
+          "marker": 5,
+          "chunk_id": "lab02/README.md::0007",
+          "source": "lab02/README.md",
+          "heading": "Lab 2 \u2014 Buffer Pool, Row vs Column Storage, Page Encryption > Results > 2. Row vs column storage (`bench_storage.py`)",
+          "score": 0.1746
+        }
+      ],
+      "answer": "This lab does **not** use PostgreSQL. [1]",
+      "citations": [
+        {
+          "marker": 1,
+          "chunk_id": "lab02/README.md::0000",
+          "source": "lab02/README.md",
+          "heading": "Lab 2 \u2014 Buffer Pool, Row vs Column Storage, Page Encryption",
+          "score": 0.321
+        }
+      ],
+      "abstained": false,
+      "evidence_reason": "evidence rule satisfied",
+      "support": {
+        "supported": true,
+        "abstained": false,
+        "reason": "all cited sentences appear verbatim in the cited chunks",
+        "problems": []
+      },
+      "expected_source_retrieved": true
+    }
+  ],
+  "comparisons": {
+    "k": {
+      "k=2": {
+        "retrieved": [
+          {
+            "marker": 1,
+            "chunk_id": "lab08/README.md::0043",
+            "source": "lab08/README.md",
+            "heading": "Lab 8 - Crash Recovery with ARIES > Run the PostgreSQL examples > Optional instructor demo: a real crash",
+            "score": 0.2602
+          },
+          {
+            "marker": 2,
+            "chunk_id": "lab08/README.md::0042",
+            "source": "lab08/README.md",
+            "heading": "Lab 8 - Crash Recovery with ARIES > Run the PostgreSQL examples > Optional instructor demo: a real crash",
+            "score": 0.2373
+          }
+        ],
+        "answer": "The model does not do this. [1]",
+        "abstained": false,
+        "support": {
+          "supported": true,
+          "abstained": false,
+          "reason": "all cited sentences appear verbatim in the cited chunks",
+          "problems": []
+        },
+        "expected_source_retrieved": true
+      },
+      "k=5": {
+        "retrieved": [
+          {
+            "marker": 1,
+            "chunk_id": "lab08/README.md::0043",
+            "source": "lab08/README.md",
+            "heading": "Lab 8 - Crash Recovery with ARIES > Run the PostgreSQL examples > Optional instructor demo: a real crash",
+            "score": 0.2602
+          },
+          {
+            "marker": 2,
+            "chunk_id": "lab08/README.md::0042",
+            "source": "lab08/README.md",
+            "heading": "Lab 8 - Crash Recovery with ARIES > Run the PostgreSQL examples > Optional instructor demo: a real crash",
+            "score": 0.2373
+          },
+          {
+            "marker": 3,
+            "chunk_id": "lab08/README.md::0020",
+            "source": "lab08/README.md",
+            "heading": "Lab 8 - Crash Recovery with ARIES > ARIES restart recovery > 2. Redo: repeat history",
+            "score": 0.2336
+          },
+          {
+            "marker": 4,
+            "chunk_id": "lab08/README.md::0019",
+            "source": "lab08/README.md",
+            "heading": "Lab 8 - Crash Recovery with ARIES > ARIES restart recovery > 2. Redo: repeat history",
+            "score": 0.2007
+          },
+          {
+            "marker": 5,
+            "chunk_id": "lab08/README.md::0021",
+            "source": "lab08/README.md",
+            "heading": "Lab 8 - Crash Recovery with ARIES > ARIES restart recovery > 3. Undo: remove the losers",
+            "score": 0.1861
+          }
+        ],
+        "answer": "The model does not do this. [1]",
+        "abstained": false,
+        "support": {
+          "supported": true,
+          "abstained": false,
+          "reason": "all cited sentences appear verbatim in the cited chunks",
+          "problems": []
+        },
+        "expected_source_retrieved": true
+      }
+    },
+    "chunking": {
+      "100/20": {
+        "chunks": 335,
+        "retrieved": [
+          {
+            "marker": 1,
+            "chunk_id": "lab08/README.md::0043",
+            "source": "lab08/README.md",
+            "heading": "Lab 8 - Crash Recovery with ARIES > Run the PostgreSQL examples > Optional instructor demo: a real crash",
+            "score": 0.2602
+          },
+          {
+            "marker": 2,
+            "chunk_id": "lab08/README.md::0042",
+            "source": "lab08/README.md",
+            "heading": "Lab 8 - Crash Recovery with ARIES > Run the PostgreSQL examples > Optional instructor demo: a real crash",
+            "score": 0.2373
+          },
+          {
+            "marker": 3,
+            "chunk_id": "lab08/README.md::0020",
+            "source": "lab08/README.md",
+            "heading": "Lab 8 - Crash Recovery with ARIES > ARIES restart recovery > 2. Redo: repeat history",
+            "score": 0.2336
+          },
+          {
+            "marker": 4,
+            "chunk_id": "lab08/README.md::0019",
+            "source": "lab08/README.md",
+            "heading": "Lab 8 - Crash Recovery with ARIES > ARIES restart recovery > 2. Redo: repeat history",
+            "score": 0.2007
+          },
+          {
+            "marker": 5,
+            "chunk_id": "lab08/README.md::0021",
+            "source": "lab08/README.md",
+            "heading": "Lab 8 - Crash Recovery with ARIES > ARIES restart recovery > 3. Undo: remove the losers",
+            "score": 0.1861
+          }
+        ],
+        "answer": "The model does not do this. [1]",
+        "abstained": false,
+        "support": {
+          "supported": true,
+          "abstained": false,
+          "reason": "all cited sentences appear verbatim in the cited chunks",
+          "problems": []
+        },
+        "expected_source_retrieved": true
+      },
+      "200/40": {
+        "chunks": 196,
+        "retrieved": [
+          {
+            "marker": 1,
+            "chunk_id": "lab08/README.md::0023",
+            "source": "lab08/README.md",
+            "heading": "Lab 8 - Crash Recovery with ARIES > Run the PostgreSQL examples > Optional instructor demo: a real crash",
+            "score": 0.2649
+          },
+          {
+            "marker": 2,
+            "chunk_id": "lab08/README.md::0011",
+            "source": "lab08/README.md",
+            "heading": "Lab 8 - Crash Recovery with ARIES > ARIES restart recovery > 3. Undo: remove the losers",
+            "score": 0.2163
+          },
+          {
+            "marker": 3,
+            "chunk_id": "lab08/README.md::0010",
+            "source": "lab08/README.md",
+            "heading": "Lab 8 - Crash Recovery with ARIES > ARIES restart recovery > 2. Redo: repeat history",
+            "score": 0.2127
+          },
+          {
+            "marker": 4,
+            "chunk_id": "lab08/README.md::0007",
+            "source": "lab08/README.md",
+            "heading": "Lab 8 - Crash Recovery with ARIES > What survives a crash",
+            "score": 0.199
+          },
+          {
+            "marker": 5,
+            "chunk_id": "lab08/README.md::0008",
+            "source": "lab08/README.md",
+            "heading": "Lab 8 - Crash Recovery with ARIES > ARIES restart recovery",
+            "score": 0.1948
+          }
+        ],
+        "answer": "The model does not do this. [1]\nUndoing in one combined reverse-LSN order touches the log in one backward sweep. [2]",
+        "abstained": false,
+        "support": {
+          "supported": true,
+          "abstained": false,
+          "reason": "all cited sentences appear verbatim in the cited chunks",
+          "problems": []
+        },
+        "expected_source_retrieved": true
+      }
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "n_vectors": 1200,
+  "dim": 32,
+  "n_queries": 10,
+  "k": 10,
+  "M": 8,
+  "seed": 42,
+  "build_seconds": 0.326,
+  "index_stats": {
+    "vectors": 1200,
+    "M": 8,
+    "ef_construction": 40,
+    "max_level": 3,
+    "levels_histogram": {
+      "0": 1049,
+      "1": 134,
+      "2": 14,
+      "3": 3
+    },
+    "nodes_at_layer0": 1200
+  },
+  "results": [
+    {
+      "setting": "exact k-NN (k=10)",
+      "mean_recall@10": 1.0,
+      "mean_query_ms": 0.071
+    },
+    {
+      "setting": "HNSW M=8 ef=10 (k=10)",
+      "mean_recall@10": 0.57,
+      "mean_query_ms": 0.166
+    },
+    {
+      "setting": "HNSW M=8 ef=50 (k=10)",
+      "mean_recall@10": 0.93,
+      "mean_query_ms": 0.406
+    }
+  ],
+  "hnsw_query_trace": [
+    {
+      "step": "entry",
+      "layer": 3,
+      "entry_point": "v0740",
+      "max_level": 3
+    },
+    {
+      "step": "greedy",
+      "layer": 3,
+      "from": "v0740",
+      "to": "v0743",
+      "distance": 1.040923
+    },
+    {
+      "step": "greedy",
+      "layer": 2,
+      "from": "v0743",
+      "to": "v0646",
+      "distance": 0.722585
+    },
+    {
+      "step": "greedy",
+      "layer": 1,
+      "from": "v0646",
+      "to": "v0270",
+      "distance": 0.536162
+    },
+    {
+      "step": "layer0_search",
+      "layer": 0,
+      "ef": 50,
+      "entry_point": "v0270",
+      "candidates": 50,
+      "top_k": [
+        "v0508",
+        "v0270",
+        "v0403",
+        "v0784",
+        "v0899",
+        "v1029",
+        "v0299",
+        "v0634",
+        "v1033",
+        "v0450"
+      ]
+    }
+  ]
+}
